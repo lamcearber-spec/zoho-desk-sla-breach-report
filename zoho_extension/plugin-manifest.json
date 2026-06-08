@@ -1,0 +1,33 @@
+{
+  "locale": ["en"],
+  "service": "DESK",
+  "storage": false,
+  "whiteListedDomains": ["https://zoho-desk-sla-breach-report.vercel.app", "https://desk.zoho.com"],
+  "modules": {
+    "widgets": [
+      {
+        "location": "desk.topband",
+        "url": "/app/widget.html",
+        "name": "sla_breach_evidence_pack",
+        "title": "SLA Breach Evidence Pack",
+        "logo": "/app/img/logo.png",
+        "icon": "/app/img/icon.png"
+      }
+    ]
+  },
+  "cspDomains": {
+    "connect-src": ["https://zoho-desk-sla-breach-report.vercel.app"]
+  },
+  "connectors": [],
+  "zohoAuthorisation": {
+    "type": "connectors",
+    "connectionLinkName": "zohodesk_read",
+    "connectionName": "Zoho Desk Read",
+    "serviceName": "zlabs_integration",
+    "userAccess": true,
+    "isUserDefinedService": false,
+    "scope": ["Desk.tickets.READ", "Desk.basic.READ", "Desk.automations.READ"]
+  },
+  "config": [],
+  "moduleSupport": false
+}

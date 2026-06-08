@@ -1,0 +1,5 @@
+{
+  "name": "SLA Breach Evidence Pack",
+  "short_description": "Generate customer-ready Zoho Desk SLA breach exhibits with business-hour overage minutes.",
+  "long_description": "Read-only Zoho Desk extension for MSPs and support teams that need per-account monthly SLA evidence packs, dated breach appendices, CSV/printable exports, and contract-credit calculations."
+}
